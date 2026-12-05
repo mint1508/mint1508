@@ -12,6 +12,6 @@ command and needs no API keys.
 |---|---|
 | [ai-platform-reference](https://github.com/mint1508/ai-platform-reference) | Next.js, NestJS and a Python AI service: provider adapters with fallback, grounded answers with citations, an MCP server, service-to-service auth |
 | [leave-management-api](https://github.com/mint1508/leave-management-api) | NestJS, Postgres and Kafka: approval workflow, concurrency-safe balances, transactional outbox, idempotent consumers |
-| [rag-support-assistant](https://github.com/mint1508/rag-support-assistant) | FastAPI and FAISS: multi-turn RAG with summarization and context budgeting, hosted or local GGUF models, retrieval evaluation |
+| [rag-support-assistant](https://github.com/mint1508/rag-support-assistant) | FastAPI and FAISS: multi-turn RAG with summarization and context budgeting, hosted or local GGUF models, retrieval evaluation. [Live demo](https://rag-support-assistant.vercel.app) |
 
 Open to remote senior and lead engineering roles.
